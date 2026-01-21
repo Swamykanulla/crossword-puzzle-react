@@ -1,0 +1,112 @@
+/* Shared Game Styles */
+.shared-game-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.shared-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.shared-header {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 20px;
+}
+
+.shared-header h1 {
+  margin: 0;
+  color: #333;
+  font-size: 24px;
+}
+
+.shared-header .subtitle {
+  color: #666;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.shared-score-box {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.score-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.score-item .label {
+  font-size: 14px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.score-item .value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #667eea;
+}
+
+.grid-preview {
+  margin-bottom: 30px;
+  background: #333;
+  padding: 20px;
+  border-radius: 8px;
+  font-family: monospace;
+  white-space: pre;
+  overflow-x: auto;
+  line-height: 1.2;
+  color: #fff;
+  display: inline-block;
+  letter-spacing: 4px;
+}
+
+.shared-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.play-btn {
+  background: #667eea;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.play-btn:hover {
+  background: #5a6fd6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.loading, .error {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}

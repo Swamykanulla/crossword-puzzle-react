@@ -1,0 +1,107 @@
+/* Game Grid Component Styles */
+.game-grid-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.grid {
+  display: grid;
+  gap: 1px;
+  background-color: #333;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.grid-cell {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: white;
+  border: 1px solid #999;
+}
+
+.grid-cell.black-cell {
+  background-color: #333;
+  border: none;
+}
+
+.grid-cell.white-cell {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.grid-cell.white-cell:hover {
+  background-color: #f0f0f0;
+}
+
+.grid-cell.selected {
+  background-color: #fff59d;
+  box-shadow: inset 0 0 0 2px #667eea;
+}
+
+.grid-cell.highlighted {
+  background-color: #e3f2fd;
+}
+
+.cell-number {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  font-size: 10px;
+  font-weight: bold;
+  color: #333;
+}
+
+.cell-input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  padding: 0;
+  text-align: center;
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+  background-color: transparent;
+  text-transform: uppercase;
+}
+
+.cell-input:focus {
+  outline: none;
+  background-color: #fff9c4;
+}
+
+.cell-input.pencil {
+  font-style: italic;
+  color: #999;
+  font-weight: normal;
+}
+
+.cell-input.correct {
+  color: #4CAF50;
+  background-color: #f1f8f6;
+}
+
+.cell-input.incorrect {
+  color: #d32f2f;
+  background-color: #ffebee;
+  text-decoration: line-through;
+}
+
+@media (max-width: 600px) {
+  .grid-cell {
+    width: 35px;
+    height: 35px;
+  }
+
+  .cell-input {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,123 @@
+.leaderboard-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  color: var(--dark-1);
+}
+
+.leaderboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.leaderboard-header h1 {
+  font-size: 2rem;
+  color: var(--primary);
+  margin: 0;
+}
+
+.back-btn {
+  padding: 10px 20px;
+  background: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.back-btn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.user-rank-card {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(51, 119, 255, 0.2);
+}
+
+.user-rank-card h3 {
+  margin: 0 0 15px 0;
+  opacity: 0.9;
+}
+
+.rank-stats {
+  display: flex;
+  gap: 40px;
+}
+
+.rank-stats .stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.rank-stats .label {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.rank-stats .value {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.scores-list {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 15px 20px;
+  background: var(--light-2);
+  color: var(--dark-2);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+td {
+  padding: 15px 20px;
+  border-bottom: 1px solid var(--light-2);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr.highlight {
+  background-color: var(--primary-subtle);
+}
+
+.rank-cell {
+  font-weight: 700;
+  width: 80px;
+}
+
+.player-cell {
+  font-weight: 600;
+}
+
+.points-cell {
+  color: var(--primary);
+  font-weight: 700;
+  text-align: right;
+}
+
+.won-cell {
+  text-align: right;
+  color: var(--success);
+}

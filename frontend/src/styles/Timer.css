@@ -1,0 +1,61 @@
+/* Timer Component Styles */
+.timer {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.timer-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.timer-display {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  font-family: 'Courier New', monospace;
+  min-width: 60px;
+  text-align: center;
+}
+
+.timer.warning {
+  background-color: rgba(255, 152, 0, 0.3);
+  border-color: #ff9800;
+  animation: pulse 1s infinite;
+}
+
+.timer.warning .timer-display {
+  color: #ffeb3b;
+  text-shadow: 0 0 8px rgba(255, 235, 59, 0.5);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+@media (max-width: 600px) {
+  .timer {
+    padding: 8px 12px;
+  }
+
+  .timer-label {
+    font-size: 12px;
+  }
+
+  .timer-display {
+    font-size: 16px;
+    min-width: 50px;
+  }
+}

@@ -1,0 +1,227 @@
+/* Grid Selector Styles */
+.grid-selector {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 40px 20px;
+}
+
+.selector-header {
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  color: white;
+}
+
+.selector-header h1 {
+  font-size: 36px;
+  margin: 0 0 30px 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.difficulty-filter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 15px 20px;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+}
+
+.difficulty-filter label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.difficulty-filter select {
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  background-color: white;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.difficulty-filter select:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.difficulty-filter select:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+.grids-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.grid-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.grid-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.card-header {
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 15px;
+}
+
+.card-header h3 {
+  margin: 0;
+  font-size: 18px;
+  flex: 1;
+}
+
+.difficulty {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.difficulty.easy {
+  background-color: rgba(76, 175, 80, 0.3);
+  color: #c8e6c9;
+  border: 1px solid rgba(76, 175, 80, 0.5);
+}
+
+.difficulty.medium {
+  background-color: rgba(255, 193, 7, 0.3);
+  color: #fff9c4;
+  border: 1px solid rgba(255, 193, 7, 0.5);
+}
+
+.difficulty.hard {
+  background-color: rgba(244, 67, 54, 0.3);
+  color: #ffcdd2;
+  border: 1px solid rgba(244, 67, 54, 0.5);
+}
+
+.card-body {
+  padding: 20px;
+  flex: 1;
+}
+
+.card-body p {
+  margin: 0 0 15px 0;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.grid-stats {
+  display: flex;
+  gap: 20px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.stat .label {
+  font-size: 12px;
+  color: #999;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.stat .value {
+  font-size: 18px;
+  font-weight: bold;
+  color: #667eea;
+}
+
+.play-btn {
+  padding: 15px 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin: 0;
+}
+
+.play-btn:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+}
+
+.play-btn:active {
+  transform: scale(0.98);
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 24px;
+  color: white;
+  font-weight: 600;
+}
+
+.error {
+  max-width: 1200px;
+  margin: 0 auto 30px;
+  padding: 20px;
+  background-color: #ffebee;
+  border-left: 4px solid #d32f2f;
+  border-radius: 8px;
+  color: #c62828;
+  font-weight: 500;
+}
+
+.no-grids {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 60px 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: white;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .grids-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .selector-header h1 {
+    font-size: 28px;
+  }
+
+  .difficulty-filter {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card-header {
+    flex-direction: column;
+  }
+}

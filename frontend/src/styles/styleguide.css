@@ -1,0 +1,607 @@
+/* =====================================================
+   Finathon 2026 – Login Page Styles
+   Strictly following Style Guide
+===================================================== */
+
+/* -------------------------------
+   Fonts
+-------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Mulish:wght@400;600&display=swap');
+
+/* -------------------------------
+   Design Tokens
+-------------------------------- */
+:root {
+    /* Primary */
+    --primary: #3377FF;
+    --primary-dark: #2659BF;
+    --primary-light: #99BBFF;
+    --primary-subtle: #E3EDFF;
+
+    /* Dark */
+    --dark-1: #3A3A3C;
+    --dark-2: #6B7588;
+    --dark-3: #8F90A6;
+    --dark-4: #C7C9D9;
+
+    /* Light */
+    --light-1: #DDE5E9;
+    --light-2: #EBEBF0;
+    --light-3: #F2F2F5;
+    --light-4: #FAFAFC;
+
+    --error: #FF3B3B;
+    --success: #06C270;
+    --warning: #FFCC00;
+    --info: #0066F7;
+    --muted: #6B7588;
+    --light: #DDE5E9;
+    --dark: #3A3A3C;
+    --white: #FFFFFF;
+    --black: #000000;
+}
+
+/* -------------------------------
+   Base
+-------------------------------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Mulish', sans-serif;
+    background: var(--light-1);
+}
+
+html,
+body {
+    height: 100%;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+.landing-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.landing-topbar {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    left: 16px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    z-index: 10;
+}
+
+.landing-team {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--dark-1);
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid var(--light-2);
+    padding: 8px 12px;
+    border-radius: 9999px;
+}
+
+.landing-userbtn {
+    width: 44px;
+    height: 44px;
+    border-radius: 9999px;
+    border: 1px solid var(--light-2);
+    background: rgba(255, 255, 255, 0.9);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.landing-userbtn i {
+    font-size: 22px;
+    color: var(--dark-1);
+}
+
+.landing-center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+}
+
+.landing-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 96px 24px 32px;
+}
+
+.landing-hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.landing-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.brand-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--primary-dark);
+}
+
+.hero-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 44px;
+    color: var(--dark-1);
+    line-height: 1.1;
+    margin: 0;
+}
+
+.hero-subtext {
+    font-family: 'Mulish', sans-serif;
+    font-size: 16px;
+    color: var(--dark-2);
+    max-width: 620px;
+}
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--light-4);
+    border: 1px solid var(--light-2);
+    border-radius: 12px;
+    padding: 10px 12px;
+    max-width: 520px;
+}
+
+.feature-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: var(--primary-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: var(--primary);
+}
+
+.feature-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--dark-1);
+}
+
+.feature-desc {
+    font-family: 'Mulish', sans-serif;
+    font-size: 14px;
+    color: var(--dark-2);
+}
+
+.landing-right {
+    display: flex;
+    justify-content: center;
+}
+
+.play-card {
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+    padding: 28px;
+    width: 100%;
+    max-width: 520px;
+    border: 1px solid var(--light-2);
+}
+
+.play-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 9999px;
+    background: var(--primary-subtle);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin: 0 auto 12px;
+}
+
+.play-title {
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 22px;
+    color: var(--dark-1);
+}
+
+.play-desc {
+    text-align: center;
+    font-size: 14px;
+    color: var(--dark-2);
+    margin-bottom: 16px;
+}
+
+.cta-primary {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding: 14px 20px;
+    border-radius: 8px;
+    border: none;
+    background: var(--primary);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.cta-primary:hover {
+    background: var(--primary-dark);
+}
+
+.cta-secondary {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding: 14px 20px;
+    border-radius: 8px;
+    border: 1px solid var(--light-2);
+    background: var(--light-4);
+    color: var(--dark-2);
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.stats-row {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.stat-card {
+    background: var(--light-4);
+    border: 1px solid var(--light-2);
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+}
+
+.stat-value {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 20px;
+    color: var(--dark-1);
+}
+
+.stat-label {
+    font-size: 12px;
+    color: var(--dark-3);
+}
+
+.how-to {
+    background: var(--white);
+    border-top: 1px solid var(--light-2);
+    border-bottom: 1px solid var(--light-2);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.how-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.how-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--dark-1);
+}
+
+.how-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.how-step {
+    background: var(--light-4);
+    border: 1px solid var(--light-2);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.step-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--dark-1);
+    margin-bottom: 6px;
+}
+
+.step-desc {
+    font-size: 14px;
+    color: var(--dark-2);
+}
+
+.how-note {
+    margin-top: 16px;
+}
+
+.note-chip {
+    background: var(--light-4);
+    border: 1px solid var(--light-2);
+    border-radius: 12px;
+    padding: 14px;
+    color: var(--dark-2);
+}
+
+@media (max-width: 980px) {
+    .landing-hero {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Results Score Card */
+.score-card {
+    background: var(--white);
+    border: 1px solid var(--light-2);
+    border-radius: 16px;
+    padding: 20px;
+    max-width: 420px;
+}
+
+.score-section {
+    margin-bottom: 14px;
+}
+
+.score-label {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    color: var(--dark-1);
+}
+
+.score-value-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.score-value {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--dark-1);
+}
+
+.score-subtext {
+    font-size: 12px;
+    color: var(--dark-3);
+}
+
+.score-points.green {
+    margin-left: auto;
+    color: #06C270;
+    font-weight: 700;
+}
+
+.score-points.blue {
+    margin-left: auto;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.score-bar {
+    width: 100%;
+    height: 6px;
+    background: var(--light-3);
+    border-radius: 9999px;
+    margin-top: 8px;
+}
+
+.score-bar-fill {
+    height: 6px;
+    background: var(--primary);
+    border-radius: 9999px;
+}
+
+.score-total {
+    margin: 10px 0;
+    text-align: center;
+    background: var(--primary-subtle);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+.score-total-label {
+    font-size: 12px;
+    color: var(--dark-3);
+}
+
+.score-total-value {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    color: var(--primary);
+}
+
+.perf-box {
+    background: var(--light-4);
+    border: 1px solid var(--light-2);
+    border-radius: 12px;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+.perf-title {
+    font-family: 'Inter', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    color: var(--dark-1);
+    margin-bottom: 8px;
+}
+
+.perf-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: var(--dark-2);
+}
+
+.results-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.share-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.share-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.landing-title {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    color: var(--dark-1);
+}
+
+.landing-subtitle {
+    margin: 10px 0 0;
+    font-family: 'Mulish', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: var(--dark-2);
+}
+
+.landing-dropdown {
+    border-radius: 12px;
+    border: 1px solid var(--light-2);
+    padding: 0;
+    min-width: 280px;
+    transform: translate(0px, 46px);
+    position: absolute;
+    inset: 0px 0px auto auto;
+    margin: 0px;
+}
+
+.landing-userline {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.landing-userline i {
+    font-size: 28px;
+    color: var(--dark-2);
+}
+
+.landing-username {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--dark-1);
+}
+
+.landing-userdetail {
+    font-family: 'Mulish', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--dark-2);
+}
+
+.fixed-screen {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fixed-screen.bg-cover {
+    background: url("../assets/hackathon_bg.webp") center / cover no-repeat;
+}
+
+.center-card {
+    width: min(520px, calc(100% - 48px));
+    padding: 48px 40px;
+    border-radius: 16px;
+    background: rgba(41, 40, 40, 0.66);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid var(--primary-subtle);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.cta-btn {
+    padding: 14px 40px;
+    border-radius: 9999px;
+    border: none;
+    cursor: pointer;
+    background: var(--primary);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.cta-btn:hover {
+    background: var(--primary-dark);
+}
+
+.cta-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(51, 119, 255, 0.3);
+}
